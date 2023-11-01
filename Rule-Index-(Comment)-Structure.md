@@ -210,6 +210,7 @@ CIS PostgreSQL 11 Benchmark 1.0.0 | 19
 EPAM | 20
 NIST SP 800-53 Rev. 5 | 21
 PCI DSS | 22
+CIS Amazon Web Services Foundations Benchmark v2.0.0 | 25
 
 <!--EndFragment-->
 </body>

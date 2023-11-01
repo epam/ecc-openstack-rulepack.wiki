@@ -1,5 +1,5 @@
 
-Up to date on 20-Oct-2023
+Up to date on 01-Nov-2023
 
 | Name                                                                   | Description                                                                         |
 |------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
@@ -14,3 +14,13 @@ Up to date on 20-Oct-2023
 | ecc-openstack-009-project_without_tags                                 | Project without tag information                                                     |
 | ecc-openstack-010-instance_without_tags_or_meta                        | Instance without tags or metadata information                                       |
 | ecc-openstack-011-volume_without_metadata                              | Volumes without metadata information                                                |
+| ecc-openstack-012-prevent_unrestricted_ingress                         | Security groups with unrestricted incoming traffic                                  |
+| ecc-openstack-013-security_group_ingress_unrestricted_22               | Security groups with unrestricted incoming traffic to SSH (22) port                 |
+| ecc-openstack-014-security_group_ingress_unrestricted_80_and_443       | Security groups with unrestricted incoming traffic to ports 80 or 443               |
+| ecc-openstack-015-default_security_group_not_restricts_all_traffic     | Default security groups do not restrict all traffic                                 | 
+| ecc-openstack-016-security_group_ingress_unrestricted_3389             | Security groups with unrestricted incoming traffic to RDP (3389) port               |
+| ecc-openstack-017-security_group_ingress_unrestricted_27017            | Security groups with unrestricted incoming traffic to MongoDB (27017) port          |
+| ecc-openstack-018-security_group_ingress_unrestricted_3306             | Security groups with unrestricted incoming traffic to MySQL (3306) port             |
+| ecc-openstack-019-security_group_ingress_unrestricted_1521             | Security groups with unrestricted incoming traffic to Oracle database (1521) port   |
+| ecc-openstack-020-security_group_ingress_unrestricted_1433_1434        | Security groups with unrestricted incoming traffic to MSSQL ports 1433, 1434        |
+| ecc-openstack-021-security_group_ingress_unrestricted_5432             | Security groups with unrestricted incoming traffic to PostgreSQL database (5432) port|
