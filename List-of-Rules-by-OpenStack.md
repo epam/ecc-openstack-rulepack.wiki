@@ -24,3 +24,5 @@ Up to date on 01-Nov-2023
 | ecc-openstack-019-security_group_ingress_unrestricted_1521             | Security groups with unrestricted incoming traffic to Oracle database (1521) port   |
 | ecc-openstack-020-security_group_ingress_unrestricted_1433_1434        | Security groups with unrestricted incoming traffic to MSSQL ports 1433, 1434        |
 | ecc-openstack-021-security_group_ingress_unrestricted_5432             | Security groups with unrestricted incoming traffic to PostgreSQL database (5432) port|
+| ecc-openstack-022-security_group_ingress_unrestricted_23               | Security groups with unrestricted incoming traffic to Telnet (23) port                 |
+
