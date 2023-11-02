@@ -25,4 +25,9 @@ Up to date on 01-Nov-2023
 | ecc-openstack-020-security_group_ingress_unrestricted_1433_1434        | Security groups with unrestricted incoming traffic to MSSQL ports 1433, 1434        |
 | ecc-openstack-021-security_group_ingress_unrestricted_5432             | Security groups with unrestricted incoming traffic to PostgreSQL database (5432) port|
 | ecc-openstack-022-security_group_ingress_unrestricted_23               | Security groups with unrestricted incoming traffic to Telnet (23) port                 |
+| ecc-openstack-023-unrestricted_outbound_traffic                        | Security groups with unrestricted outbound traffic                       |
+| ecc-openstack-024-security_group_without_tag_information               | Security groups without tag information                                  |
+| ecc-openstack-025-server_with_unrestricted_common_ports_part1          | Security groups allow unrestricted access to ports with high risk (20-23, 25, 80, 110, 135, 143, 443, 445, 1433, 1434) |
+| ecc-openstack-026-server_with_unrestricted_common_ports_part2          | Security groups allow unrestricted access to ports with high risk (3000, 3306, 3389, 4333, 5000, 5432, 5500, 5601, 8080, 8088, 8888, 9200, 9300) |
+
 
