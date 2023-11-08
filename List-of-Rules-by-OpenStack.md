@@ -29,5 +29,8 @@ Up to date on 01-Nov-2023
 | ecc-openstack-024-security_group_without_tag_information               | Security groups without tag information                                  |
 | ecc-openstack-025-server_with_unrestricted_common_ports_part1          | Security groups allow unrestricted access to ports with high risk (20-23, 25, 80, 110, 135, 143, 443, 445, 1433, 1434) |
 | ecc-openstack-026-server_with_unrestricted_common_ports_part2          | Security groups allow unrestricted access to ports with high risk (3000, 3306, 3389, 4333, 5000, 5432, 5500, 5601, 8080, 8088, 8888, 9200, 9300) |
-
+| ecc-openstack-027-user_mfa_disabled                                    | Multi-factor authentication (MFA) is not enabled for users |
+| ecc-openstack-028-ignore_lockout_failure_attempts_enabled              | Users with the ignore_lockout_failure_attempts option enabled|
+| ecc-openstack-029-ignore_password_expiry                               | Users with the ignore_password_expiry option enabled|
+| ecc-openstack-030-user_without_password_expiration                     | Users without a password expiration date set|
 
