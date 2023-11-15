@@ -34,4 +34,4 @@ Up to date on 01-Nov-2023
 | ecc-openstack-029-ignore_password_expiry                               | Users with the ignore_password_expiry option enabled|
 | ecc-openstack-030-user_without_password_expiration                     | Users without a password expiration date set|
 | ecc-openstack-031-secret_without_expiration                            | Barbican secrets without expiration date |
-
+| ecc-openstack-032-image_not_signed                                     | Images are not signed |
