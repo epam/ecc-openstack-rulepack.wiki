@@ -100,5 +100,5 @@ When you have a (Issue) ticket assigned for you to create a new rule, you should
 > :information_source: **Note**: 
 > If you pushed a branch to a remote repository, but after sometime you do not need it anymore, delete it from there. Do not keep unnecessary branches in a remote repository, keep it only if you need it in the future.
 
-> :warning: **warning**: 
+> :warning: **Warning**: 
 > Under no circumstances should you commit and push secret keys, credentials, or any kind of secret information to a remote repository.

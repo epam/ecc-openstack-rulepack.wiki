@@ -41,12 +41,12 @@ Before you start writing a code, you need to create the necessary folders.
 
 Perform the following steps:
 
-1\. In the local branch, in the folder "**terraform**", create a general folder with the name of the policy, e.g., `"ecc-openstack-000-example_policy"`.
+1\. In the local branch, in the folder "**terraform**", create a general folder with the name of the policy, e.g., `ecc-openstack-000-example_policy`.
 
 2\. In this folder, create three other folders:
 
-*   Folder with <span style="color: green;">"green"</span> infrastructure – name: `"green"`
-*   Folder with <span style="color: red;">"red"</span> infrastructure – name: `“red”`
+*   Folder with <span style="color: green;">"green"</span> infrastructure – name: `green`
+*   Folder with <span style="color: red;">"red"</span> infrastructure – name: `red`
 
 This should look something like this:
 
@@ -153,7 +153,7 @@ Value of the argument "Name" must include:
 
 *   Rule ID;
 *   Resource description;
-*   Infrastructure identification: `"green"` or `"red"`.
+*   Infrastructure identification: `green` or `red`.
 
 For example:
 
